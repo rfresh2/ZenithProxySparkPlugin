@@ -8,6 +8,9 @@ registries:
   vc-maven:
     type: maven-repository
     url: https://maven.2b2t.vc
+  lucko:
+    type: maven-repository
+    url: https://repo.lucko.me
 updates:
   - package-ecosystem: "gradle"
     directory: "/"

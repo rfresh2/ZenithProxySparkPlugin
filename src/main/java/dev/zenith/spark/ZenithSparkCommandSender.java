@@ -5,19 +5,19 @@ import com.zenith.network.server.ServerSession;
 import com.zenith.util.ComponentSerializer;
 import me.lucko.spark.common.command.sender.CommandSender;
 import net.kyori.adventure.text.Component;
-import org.jetbrains.annotations.NotNull;
-import org.jetbrains.annotations.Nullable;
+import org.jspecify.annotations.NonNull;
+import org.jspecify.annotations.Nullable;
 
 import java.util.UUID;
 
 import static com.zenith.Globals.DISCORD;
 
 public class ZenithSparkCommandSender implements CommandSender {
-    @NotNull private final String name;
-    @Nullable private final UUID uuid;
-    @Nullable private final ServerSession session;
+    private final @NonNull String name;
+    private final @Nullable UUID uuid;
+    private final @Nullable ServerSession session;
 
-    public ZenithSparkCommandSender(final @NotNull String name, final @Nullable UUID uuid, final @Nullable ServerSession session) {
+    public ZenithSparkCommandSender(final @NonNull String name, final @Nullable UUID uuid, final @Nullable ServerSession session) {
         this.name = name;
         this.uuid = uuid;
         this.session = session;

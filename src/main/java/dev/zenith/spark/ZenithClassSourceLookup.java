@@ -1,7 +1,7 @@
 package dev.zenith.spark;
 
 import me.lucko.spark.common.sampler.source.ClassSourceLookup;
-import org.checkerframework.checker.nullness.qual.Nullable;
+import org.jspecify.annotations.Nullable;
 
 import java.util.HashMap;
 import java.util.Map;
